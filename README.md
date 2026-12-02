@@ -154,7 +154,10 @@ int main()
 ```
 
 ## OUTPUT:
-<img width="1359" height="582" alt="WhatsApp Image 2026-12-02 at 9 19 26 AM" src="https://github.com/user-attachments/assets/4f9c887a-9819-41fb-a126-d1c06f560020" />
+<
+<img width="766" height="416" alt="image" src="https://github.com/user-attachments/assets/319cfb3e-3a96-4917-ae94-e4064027f035" />
+
+/>
 
 ## RESULT:
 Thus the program has been executed by using CUDA to mulptiply two matrices. It is observed that there are variations in host and device elapsed time. Device took ___0.104288___________time and host took __0.103353_________time.
